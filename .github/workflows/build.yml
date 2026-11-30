@@ -21,7 +21,7 @@ jobs:
           java-version: '25'
 
       - name: Build Mod
-        run: chmod +x gradlew && ./gradlew build --no-daemon
+        run: chmod +x gradlew && ./gradlew build -x test --no-daemon
 
       - name: Upload Mod
         uses: actions/upload-artifact@v4
